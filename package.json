@@ -1,0 +1,13 @@
+{
+  "name": "login-app",
+  "version": "1.0.0",
+  "description": "A simple login page project for learning Jenkins CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
